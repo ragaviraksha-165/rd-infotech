@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fff0f5; 
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+header {
+    background-color: #ff66b2; 
+    background-image: url(https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/rockcms/2024-06/240610-beauty-awards-2024-face-makeup-winners-vl-social-74fb90.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right;
+    padding: 20px 0;
+    text-align: center;
+    color: #fff9f9;
+}
+
+.site-title {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.nav-links li a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: white;
+    color: #c2185b; 
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.nav-links li a:hover {
+    background-color: #f06292; 
+    color: white;
+}
+
+#home.hero {
+    background-image: url(https://wallpapercat.com/w/full/d/3/f/938536-3840x2160-desktop-4k-makeup-background-photo.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: left;
+    background-color: #e3f1d5;
+    text-align: center;
+    padding: 20px 80px;
+}
+
+.hero h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #800040;
+}
+
+.hero p {
+    font-size: 1.2em;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #ff1493;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #c71585;
+}
+
+#about.about {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #f9abdd;
+    background-image: url(https://www.shutterstock.com/image-photo/face-young-beautiful-girl-bright-600nw-710678467.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: left;
+    color: #333;
+}
+
+.about h2 {
+    color: #d6336c;
+    margin-bottom: 15px;
+}
+
+
+#services.features {
+    background-color: white;
+    padding: 60px 20px;
+}
+
+.features h2 {
+    text-align: center;
+    color: #d6336c;
+    margin-bottom: 40px;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.feature-item {
+    background-color: #ffe4e1;
+    padding: 20px;
+    flex: 1 1 30%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 20, 147, 0.2);
+    text-align: center;
+}
+
+
+.moving-image-section {
+    overflow: hidden;
+    background-color: #ffe6f0;
+    padding: 20px 0;
+}
+
+.image-slider {
+    display: flex;
+    width: max-content;
+    animation: scroll-left 15s linear infinite;
+}
+
+.image-slider img {
+    width: 300px;
+    height: auto;
+    margin-right: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 105, 180, 0.3);
+}
+
+@keyframes scroll-left {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+
+#reviews.testimonials {
+    padding: 60px 20px;
+    background-color: #ffe6f0;
+}
+
+.testimonials h2 {
+    text-align: center;
+    color: #d6336c;
+    margin-bottom: 40px;
+}
+
+.testimonial-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.testimonial-item {
+    background-color: white;
+    padding: 20px;
+    flex: 1 1 40%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 105, 180, 0.2);
+    text-align: center;
+}
+
+.testimonial-item h4 {
+    margin-top: 10px;
+    color: #800040;
+}
+
+
+#contact.cta {
+    background-color: #ffb6c1;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cta h2 {
+    color: #800040;
+    margin-bottom: 10px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #e3f1d5;
+    color: black;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .feature-grid,
+    .testimonial-grid,
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-item,
+    .testimonial-item {
+        width: 80%;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+}
+hr {
+    border: none;
+    height: 3px;
+    background-color: #ffffff; 
+    margin-bottom: 20px;
+}
+.feature-item {
+    background-color: #ffe4e1; 
+    padding: 50px ;
+    flex: 1 1 30%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 20, 147, 0.2);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(255, 20, 147, 0.4);
+    background-color: #ffcce0; 
+}

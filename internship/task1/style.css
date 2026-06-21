@@ -1,0 +1,164 @@
+img {
+    max-width: 300px;
+    width: 80%;
+    border-radius: 10px;
+    border: 4px solid white;
+  }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body, html {
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+  }
+  
+  .navbar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    padding: 20px 50px;
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  }
+  
+  .logo {
+    font-size: 1.8em;
+    font-weight: bold;
+  }
+  
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 1em;
+    transition: color 0.3s;
+  }
+  
+  .nav-links a:hover {
+    color: #1e90ff;
+  }
+  
+ 
+  .slide {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    color: white;
+    padding-top: 100px; 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+  
+ .content {
+    text-align: left;
+    max-width: 700px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  .intro {
+    background-image: url(https://static1.hotcarsimages.com/wordpress/wp-content/uploads/2022/01/Paul-Walker-family.jpg);
+    
+  }
+  .intro .content {
+    margin-left: 50px;
+    margin-right: auto;
+  }
+  
+
+  .qualities {
+    background-image: url(https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2018/09/1200/675/paul-walker-black-jacket-reuters.jpg?ve=1&tl=1);
+  }
+  
+  .qualities .content {
+    margin-left: 50px;
+    margin-right: auto;
+  }
+  
+ 
+  .legacy {
+    background-image:url(https://www.cafe.se/app/uploads/2021/05/c9367314-paul-walker-bil.jpg);
+  }
+  .legacy .content {
+    margin-left: 50px;
+    margin-right: auto;
+  }
+  
+
+  .concl {
+    background-image: url(https://grantland.com/wp-content/uploads/2013/12/grant_a_walker_gb1_640x3601.jpg?w=750);
+    background-color: black;
+  }
+  
+  .concl .content {
+    margin-right: 50px;
+    margin-left: auto;
+    text-align: right;
+  }
+  
+ 
+  .footer-slide {
+    background-color: #222;
+    color: white;
+    text-align: left;
+  }
+  
+  .footer-slide .content {
+    margin-left: 50px;
+    margin-right: auto;
+  }
+  
+ 
+  .main-footer {
+    margin-top: auto;
+    padding: 20px;
+    background-color: #111;
+    color: #aaa;
+    text-align: center;
+    font-size: 0.9em;
+    border-top: 1px solid #333;
+  }
+  
+ 
+  .content h1, .content h2, .content h3 {
+    margin-bottom: 15px;
+  }
+  
+  .content p {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    line-height: 1.6em;
+  }
+  
+
+ 
+  .custom-iframe {
+    width: 500px;            
+    height: 550px;           
+    border: none;           
+    margin-left: 0;         
+    display: block;
+   
+  }
+  
+  .concl .content {
+    margin-left: 50px;      
+    margin-right: auto;
+    text-align: left;
+  }
+  
